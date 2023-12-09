@@ -6,7 +6,10 @@
 - Click to enter the Site Builder App.
 - Since you have no existing sites, SB drops you into Create Site workflow.
 - Create Site collects enough information to generate the home page (plus name for subdomain).
-
+- Wizard walks user through creation of About page.
+- Wizard walks user through setup of email provider (mailing list sign-up forms).
+- Wizard prompts user to enter their book data.
+- Users are allowed to preview each page before it is published.
 
 ## Feature Breakdown
 
